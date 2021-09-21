@@ -8,13 +8,13 @@ For a sample version as **0.41.3**, each of the numbers denote:
 
 ## Minor Versions
 
-The `master` branch will be regularly updated by programmers from their code
-branches, and `promoted` will be frequently merged into `master` with no specific schedule by programming team leads. After end of two weeks, `master` branch will get a minor version release, and the changelog will be reflected into `promoted` branch.
+The `main` branch will be regularly updated by programmers from their code
+branches, and `promoted` will be continuously merged into `main`. After QA and validation, `main` branch will get a minor version release, and the changelog will be reflected into `promoted` branch. Internal playable builds will follow these updates.
 
 ## Major Versions
 
-After `promoted` branch gets its minimum two minor version releases, it will also get a major version release, and the changelog will be reflected into `stable` branch after QA process by programming & creative team leads. Internal playable builds will follow these version updates.
+The `promoted` branch will be reflected into `stable` branch after QA process by programming & creative team leads. This will be released as a playtester playable build.
 
 ## Public Release Versions
 
-The `release` branch will be updated after minimum two major version releases, with code and engine updates from `stable`, after an approval for enhanced stability and quality by the programming & creative team leads. Public playable builds will follow these version updates.
+The `release` branch will be updated with code and engine updates from `stable`, after an approval for enhanced stability and quality by the programming & creative team leads. Public playable builds will follow these version updates.
