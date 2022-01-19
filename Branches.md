@@ -32,11 +32,11 @@ This branch will be merged after a PR as needed, with the same review process as
 
 Creatives will work on the `promoted` branch to add, modify or delete content.
 
-Files will be locked on this branch as they are checked in.
+Files will be locked on this branch before they are checked in.
 
 # Engine updates
 
-`main` will always have Unreal Engine 4 version association kept in sync to the our latest custom engine release.
+Programmers will work off the latest engine source.
 
 The engine versions in `promoted`, `stable` and `release` will be updated with each new minor, major & release version updates.
 

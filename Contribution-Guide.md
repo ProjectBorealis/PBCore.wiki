@@ -13,7 +13,7 @@ Finally, there is the blue checkmark with a lock icon for when something is chec
 
 ![Checked out by another user](https://docs.unrealengine.com/Images/Engine/UI/SourceControl/CheckedOut.jpg)
 
-This means the asset has been checked out and locked by another user. You cannot make changes to these assets. You may ask in `#tech-support` if it is critical that you modify the asset, and the person who has locked it may unlock it. If the person is unresponsive, a Team Lead can unlock the file.
+This means the asset has been checked out and locked by another user. You cannot make changes to these assets. You may ask in `#tech-support` if it is critical that you modify the asset, and the person who has locked it can unlock it. If the person is unresponsive or cannot unlock the file, you may use the unlock workflow to force it.
 
 # Git source control plugin docs
 

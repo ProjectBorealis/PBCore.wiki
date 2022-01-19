@@ -41,17 +41,17 @@ This synchronization process is dictated by our [[Release Procedure]].
 
 ##### main -> promoted Merge
 
-This pipeline works with the schedule explained in our release procedure wiki page. If any kind of conflict happens, they will be resolved manually by programming team leads. After end of the merge, a tag with minor version update will be created, and the automatically generated changelog from merge messages will be pushed into Discord #changelog channel & Discourse automatically with help of their APIs.
+This pipeline works with the schedule explained in our release procedure wiki page. If any kind of conflict happens, they will be resolved manually by programming team leads. After end of the merge, a tag with minor version update will be created, and the automatically generated changelog from merge messages will be pushed into Discord #release-notes channel & Discourse automatically with help of their APIs.
 
 ##### promoted -> stable Merge
 
-This pipeline works with the schedule explained in our release procedure wiki page. If any kind of conflict happens, they will be resolved manually by programming team leads. After end of the merge, a tag with major version update will be created, and the automatically generated changelog from merge messages will be pushed into Discord #changelog channel & Discourse automatically with help of their APIs. 
+This pipeline works with the schedule explained in our release procedure wiki page. If any kind of conflict happens, they will be resolved manually by programming team leads. After end of the merge, a tag with major version update will be created, and the automatically generated changelog from merge messages will be pushed into Discord #release-notes channel & Discourse automatically with help of their APIs. 
 
 ##### stable -> release Merge
 
-This pipeline works with the schedule explained in our release procedure wiki page. If any kind of conflict happens, they will be resolved manually by programming team leads. After end of the merge, a tag with release version update will be created, and the automatically generated changelog from merge messages will be pushed into Discord #changelog channel & Discourse automatically with help of their APIs. 
+This pipeline works with the schedule explained in our release procedure wiki page. If any kind of conflict happens, they will be resolved manually by programming team leads. After end of the merge, a tag with release version update will be created, and the automatically generated changelog from merge messages will be pushed into Discord #release-notes channel & Discourse automatically with help of their APIs. 
 
-After this merge & version release, Team City will trigger a playable public game build job, tagged with the same release version in the repository.
+After this merge & version release, Actions will trigger a playable public game build job, tagged with the same release version in the repository.
 
 ##### promoted -> main Merge
 

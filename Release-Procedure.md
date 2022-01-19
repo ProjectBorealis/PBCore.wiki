@@ -9,7 +9,10 @@ For a sample version as **0.41.3**, each of the numbers denote:
 ## Minor Versions
 
 The `main` branch will be regularly updated by programmers from their code
-branches, and `promoted` will be continuously merged into `main`. After QA and validation, `main` branch will get a minor version release, and the changelog will be reflected into `promoted` branch. Internal playable builds will follow these updates.
+branches, and `promoted` will be continuously merged into `main`.
+After QA and validation, `main` branch will be merged into `staging` for a release,
+and the changelog will be reflected into `promoted` branch once deployed.
+Internal playable builds will follow these updates.
 
 ## Major Versions
 

@@ -102,7 +102,7 @@ Finally, the commit footer. This is optional and should be reserved for linking 
 
 # IDE set up
 
-We recommend Visual Studio 2019 with at least the following installer settings:
+We recommend Visual Studio 2022 with at least the following installer settings:
 
 * Game Development with C++ workload
 * Unreal Engine Installer
@@ -115,6 +115,7 @@ You may also want the following optional components:
 * C++ profiling tools
 * IntelliTrace
 * IntelliCode
+* AddressSanitizer
 
 Alternatively, you can import (Visual Studio Installer > More > Import configuration) our .vsconfig `LINK REDACTED`. Make sure to rename the file to `.vsconfig` before trying to import.
 
@@ -127,7 +128,7 @@ For a smoother experience with formatting, you will want to use these settings:
 
 And, optionally, this extension to format on save: https://marketplace.visualstudio.com/items?itemName=mynkow.FormatdocumentonSave
 
-Note that a custom clang-format.exe is used. You must [install Clang 10](https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.0/LLVM-10.0.0-win64.exe) for support for the latest formatting features.
+Note that a custom clang-format.exe is used. You must [install Clang 13.0.0](https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/LLVM-13.0.0-win64.exe) for support for the latest formatting features.
 
 ### Include style
 
@@ -201,10 +202,6 @@ If you want to debug graphics, download RenderDoc, which our project has integra
 ### GitHub CLI
 
 To help with managing GitHub, you can use the [GitHub CLI](https://cli.github.com/) to run common GitHub tasks from the command line.
-
-### Classifier
-
-Need help finding a class or import statement? Use [Classifier](http://classifier.celdevs.com/)
 
 ### Missing or Out of Date Modules Prompt
 

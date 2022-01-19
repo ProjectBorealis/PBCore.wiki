@@ -2,7 +2,7 @@ The Project Borealis UE4 project requires some tools and software to be installe
 
 # Unreal Engine 4
 
-Project Borealis uses our own custom UE4 version based on `4.25+`, so you will not be using anything from the Epic Games Launcher.
+Project Borealis uses our own custom UE4 version based on `4.27`, so you will not be using anything from the Epic Games Launcher.
 
 # OS
 
@@ -18,7 +18,7 @@ We use Git for source control, so you will have to install it.
 
 Don't just spam next through the installer! Here's the installation instructions for Git, with pages where you have to select different options labeled in the steps.
 
-1) Download and run the Git installer from [GitHub](https://github.com/microsoft/git/releases) (under Assets, run `Windows.installer.exe.exe`).
+1) Download and run the Git installer from [GitHub](https://github.com/microsoft/git/releases) (under Assets, run `Git-2.xx.x.vfs.0.0-64-bit.exe`).
 
 ![Select Components window](images/components.png)
 
@@ -37,7 +37,7 @@ Required options:
 
 5) Download and install the latest version of Git LFS [from GitHub](https://git-lfs.github.com/). Do **NOT** run `git-lfs install`.
 
-6) Install the [latest release .exe](https://github.com/microsoft/Git-Credential-Manager-Core/releases) of Git Credential Manager Core.
+6) Install the [latest gcmcore-win-x86.exe](https://github.com/GitCredentialManager/git-credential-manager/releases) of Git Credential Manager.
 
 # Additional prerequisites for programmers
 

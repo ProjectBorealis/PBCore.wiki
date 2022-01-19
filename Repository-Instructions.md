@@ -6,7 +6,7 @@
 
 **(CREATIVES)** `git -c filter.lfs.smudge= -c filter.lfs.process= -c filter.lfs.required=false clone --depth 1 -b promoted REDACTED && cd REDACTED && git-lfs pull`
 
-**(PROGRAMMERS)** `git -c filter.lfs.smudge= -c filter.lfs.process= -c filter.lfs.required=false clone --depth 1 -b main REDACTED && cd REDACTED && git-lfs pull`
+**(PROGRAMMERS)** `git -c filter.lfs.smudge= -c filter.lfs.process= -c filter.lfs.required=false clone --depth 1 -b trunk REDACTED && cd REDACTED && git-lfs pull`
 
 **Then continue from here:**
 
